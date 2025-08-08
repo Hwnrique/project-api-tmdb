@@ -1,0 +1,21 @@
+* {
+    font-family: "Mozilla Text";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1d2036;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: #275df0;
+    transition: .5s;
+}
+
+a:hover {
+    color: #0937b6;
+}
